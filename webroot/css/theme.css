@@ -1,0 +1,24 @@
+/* Light Pink */
+body.light-mode {
+    background: #fff7fb;
+    color: #333;
+}
+
+.text-pink {
+    color: #ef88ad;
+}
+
+/* Dark Mode */
+body.dark-mode {
+    background: #121212;
+    color: #f5f5f5;
+}
+
+body.dark-mode .card {
+    background: #1f1f1f;
+    color: #fff;
+}
+
+body.dark-mode .sidebar {
+    background: #1e1e2f;
+}
